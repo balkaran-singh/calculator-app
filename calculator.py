@@ -14,6 +14,7 @@ def divide(a, b):
     if b == 0:
         return "Error: cannot divide by zero"
     return a / b
+    return round(a / b, 2)
 
 
 if __name__ == "__main__":
